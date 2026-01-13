@@ -44,7 +44,7 @@ return (
 
     <button onClick={submit}>Click to create new Blog</button>
     {newPost.map((post) => (
-      <BlogPost key={post.id} id={post.id} title={post.title} content={post.content} onDelete={post.onDelete} />
+      <BlogPost id={post.id} title={post.title} content={post.content} onDelete={post.onDelete} />
     ))}
   </div>
 );
